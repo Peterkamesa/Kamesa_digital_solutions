@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kamesa Digital Solutions helps businesses turn data into insights and ideas into practical digital solutions through data analytics, dashboards, automation and web development.">
+  <meta name="theme-color" content="#101B38">
+  <title>Kamesa Digital Solutions | Data. Technology. Solutions.</title>
+  <style>
+    :root {
+      --navy:#101B38; --teal:#21D4A1; --blue:#4385E8; --ink:#172033;
+      --muted:#667085; --light:#F4F7FB; --white:#fff; --line:#E5EAF1;
+      --shadow:0 18px 50px rgba(16,27,56,.09); --radius:20px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--navy);color:#dbe5f5;font-size:.88rem;padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);z-index:20;border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.02em;color:var(--navy)}
+    .brand-mark{width:42px;height:42px;border-radius:13px;background:var(--teal);display:grid;place-items:center;font-size:1.5rem;font-weight:900}
+    .brand small{display:block;color:#168e70;font-size:.66rem;letter-spacing:.17em;margin-top:-4px}
+    .navlinks{display:flex;gap:26px;align-items:center;font-size:.94rem;font-weight:650}
+    .navlinks a:hover{color:#168e70}
+    .menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px;font-size:1.1rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:11px;font-weight:750;transition:.2s;cursor:pointer;border:1px solid transparent}
+    .btn-primary{background:var(--teal);color:var(--navy)}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(33,212,161,.25)}
+    .btn-outline{border-color:#cbd5e1;color:white}
+    .btn-outline:hover{background:rgba(255,255,255,.1)}
+    .hero{background:radial-gradient(circle at 85% 20%,rgba(67,133,232,.28),transparent 32%),linear-gradient(135deg,#101B38 0%,#17294d 100%);color:white;padding:92px 0 88px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center}
+    .eyebrow{color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,5.5vw,4.7rem);line-height:1.07;letter-spacing:-.045em;margin:16px 0 20px}
+    .hero p{font-size:1.12rem;color:#d5deef;max-width:610px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-note{margin-top:26px;color:#b7c5dc;font-size:.9rem}
+    .visual-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:24px;border-radius:24px;box-shadow:0 30px 70px rgba(0,0,0,.2);transform:rotate(1deg)}
+    .visual-top{display:flex;justify-content:space-between;color:#d5deef;font-size:.8rem;margin-bottom:24px}
+    .visual-title{font-size:1.1rem;font-weight:750;margin-bottom:5px}
+    .visual-sub{font-size:.8rem;color:#b7c5dc}
+    .chart{height:150px;display:flex;align-items:end;gap:10px;padding:15px 8px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+    .bar{flex:1;background:linear-gradient(180deg,var(--teal),#4385e8);border-radius:7px 7px 0 0;min-height:20px}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+    .metric{background:rgba(255,255,255,.08);padding:13px;border-radius:12px}
+    .metric strong{display:block;color:var(--teal);font-size:1.25rem}
+    .metric span{font-size:.72rem;color:#d5deef}
+    section{padding:82px 0}
+    .section-head{max-width:700px;margin-bottom:38px}
+    .kicker{font-size:.76rem;text-transform:uppercase;letter-spacing:.15em;color:#168e70;font-weight:850}
+    h2{font-size:clamp(2rem,4vw,2.9rem);line-height:1.15;letter-spacing:-.035em;color:var(--navy);margin:10px 0 14px}
+    .section-head p{color:var(--muted);font-size:1.04rem;margin:0}
+    .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 8px 28px rgba(16,27,56,.035)}
+    .card-icon{width:48px;height:48px;border-radius:14px;background:#e7fbf4;color:#087d60;display:grid;place-items:center;font-size:1.35rem;margin-bottom:18px}
+    h3{color:var(--navy);font-size:1.2rem;margin:0 0 8px}
+    .card p{color:var(--muted);margin:0 0 14px}
+    ul.clean{padding-left:19px;margin:0;color:#475467}
+    ul.clean li{margin:6px 0}
+    .pricing{background:var(--light)}
+    .price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .price-card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+    .price-card.featured{border:2px solid var(--teal);box-shadow:var(--shadow)}
+    .price-card .type{font-size:.76rem;color:#168e70;font-weight:850;text-transform:uppercase;letter-spacing:.1em}
+    .price{font-size:1.7rem;font-weight:850;color:var(--navy);margin:12px 0 4px}
+    .price-card p{font-size:.9rem;color:var(--muted);min-height:58px}
+    .price-card ul{font-size:.88rem;flex:1}
+    .price-card .btn{margin-top:18px;width:100%;font-size:.9rem}
+    .note{font-size:.85rem;color:var(--muted);margin-top:18px}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .work-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white}
+    .work-art{height:155px;background:linear-gradient(135deg,#101B38,#31558d);padding:22px;color:white;display:flex;flex-direction:column;justify-content:space-between}
+    .work-art.teal{background:linear-gradient(135deg,#087d60,#21D4A1);color:#082e27}
+    .work-art.blue{background:linear-gradient(135deg,#254a87,#4385E8)}
+    .work-art .mini{font-size:.73rem;letter-spacing:.13em;text-transform:uppercase;opacity:.8}
+    .work-art strong{font-size:1.25rem;line-height:1.2;max-width:240px}
+    .work-copy{padding:21px}
+    .work-copy p{font-size:.91rem;color:var(--muted);margin:0}
+    .tag{display:inline-block;background:#eef3fa;color:#344563;border-radius:30px;padding:5px 10px;font-size:.73rem;font-weight:700;margin-top:12px}
+    .about{background:var(--light)}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+    .about-panel{background:var(--navy);color:white;border-radius:24px;padding:32px}
+    .about-panel h3{color:white;font-size:1.5rem}
+    .about-panel p{color:#d5deef}
+    .about-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+    .point{background:rgba(255,255,255,.08);border-radius:12px;padding:14px;font-size:.88rem}
+    .about-copy p{color:var(--muted)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .step-num{font-size:.8rem;font-weight:900;color:#168e70;background:#e7fbf4;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;margin-bottom:14px}
+    .contact{background:var(--navy);color:white}
+    .contact h2{color:white}
+    .contact .section-head p{color:#d5deef}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+    .contact-details{display:grid;gap:14px;margin-top:26px}
+    .contact-item{padding:16px;border:1px solid rgba(255,255,255,.17);border-radius:13px;color:#d5deef}
+    .contact-item strong{display:block;color:var(--teal);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
+    form{background:white;border-radius:20px;padding:25px;color:var(--ink)}
+    label{display:block;font-size:.85rem;font-weight:750;margin:12px 0 6px}
+    input,textarea,select{width:100%;padding:12px 13px;border:1px solid #d8dee8;border-radius:10px;font:inherit;background:white}
+    textarea{min-height:115px;resize:vertical}
+    form .btn{width:100%;margin-top:17px;border:0}
+    .form-help{font-size:.78rem;color:var(--muted);margin:10px 0 0}
+    footer{background:#0b1429;color:#aebbd0;padding:25px 0;font-size:.85rem}
+    footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .footer-brand{color:white;font-weight:800}
+    @media(max-width:900px){.hero-grid,.about-grid{grid-template-columns:1fr}.visual-card{max-width:560px}.price-grid{grid-template-columns:repeat(2,1fr)}.work-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:650px){
+      .container{width:min(100% - 30px,1120px)}
+      nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:18px 22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:16px}.navlinks.open{display:flex}
+      .navlinks .btn{width:100%}.hero{padding:66px 0}.hero-grid{gap:35px}section{padding:62px 0}
+      .services-grid,.price-grid,.work-grid,.steps,.contact-grid{grid-template-columns:1fr}
+      .metrics{gap:7px}.metric{padding:10px}.metric strong{font-size:1.05rem}
+      .about-points{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Serving businesses in Kenya and beyond</span><span>Data analytics · Software development · Automation</span></div></div>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home" aria-label="Kamesa Digital Solutions home">
+        <span class="brand-mark">K</span><span>KAMESA<small>DIGITAL SOLUTIONS</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="navlinks" id="navLinks">
+        <a href="#services">Services</a><a href="#pricing">Packages</a><a href="#work">Portfolio</a><a href="#about">About</a>
+        <a class="btn btn-primary" href="#contact">Get a quotation</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Practical technology for better decisions</div>
+          <h1>Make your data work. Make your ideas happen.</h1>
+          <p>Kamesa Digital Solutions helps businesses and organisations simplify their work through data analytics, business dashboards, automation and custom software.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Discuss your project</a>
+            <a class="btn btn-outline" href="#services">Explore services</a>
+          </div>
+          <div class="hero-note">Clear communication. Practical solutions. Scope-led pricing.</div>
+        </div>
+        <div class="visual-card" aria-label="Illustrative analytics dashboard">
+          <div class="visual-top"><span>KDS / INSIGHTS</span><span>DEMO VIEW</span></div>
+          <div class="visual-title">Business performance</div>
+          <div class="visual-sub">Illustrative dashboard visual · sample data</div>
+          <div class="chart">
+            <div class="bar" style="height:36%"></div><div class="bar" style="height:55%"></div>
+            <div class="bar" style="height:43%"></div><div class="bar" style="height:76%"></div>
+            <div class="bar" style="height:62%"></div><div class="bar" style="height:91%"></div>
+            <div class="bar" style="height:72%"></div>
+          </div>
+          <div class="metrics">
+            <div class="metric"><strong>Data</strong><span>Clean & organise</span></div>
+            <div class="metric"><strong>Analyse</strong><span>Find patterns</span></div>
+            <div class="metric"><strong>Act</strong><span>Make decisions</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head"><div class="kicker">What we do</div><h2>Digital services built around real business needs.</h2><p>Get focused support for a specific task or work with us on a larger digital project. Every engagement starts with understanding your needs and agreeing on the deliverables.</p></div>
+        <div class="services-grid">
+          <article class="card"><div class="card-icon">▥</div><h3>Data analytics & visualisation</h3><p>Turn spreadsheets and raw datasets into useful information for planning and decision-making.</p><ul class="clean"><li>Data cleaning and preparation</li><li>Excel analysis and automation</li><li>Power BI dashboards and reports</li><li>Python and SQL analysis</li></ul></article>
+          <article class="card"><div class="card-icon">⌘</div><h3>Website & software development</h3><p>Build accessible, responsive digital tools that help your organisation work more efficiently.</p><ul class="clean"><li>Business and portfolio websites</li><li>Custom web applications</li><li>Digital forms and record systems</li><li>Database-backed solutions</li></ul></article>
+          <article class="card"><div class="card-icon">⚙</div><h3>Business process automation</h3><p>Reduce repetitive manual work with practical, maintainable workflows.</p><ul class="clean"><li>Spreadsheet automation</li><li>Automated reports and summaries</li><li>Data collection workflows</li><li>System improvement and support</li></ul></article>
+          <article class="card"><div class="card-icon">⌁</div><h3>Technical data solutions</h3><p>Apply analytical and programming skills to specialised datasets and technical projects.</p><ul class="clean"><li>Research data processing</li><li>Weather data analysis and visualisation</li><li>Technical dashboards</li><li>IoT data prototyping by agreement</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Simple starting packages</div><h2>Know what to expect before we begin.</h2><p>Indicative introductory prices for clearly scoped projects. Final quotations depend on data volume, features, integrations, deadlines and revisions.</p></div>
+        <div class="price-grid">
+          <article class="price-card"><div class="type">Starter</div><h3>Excel data support</h3><div class="price">From KSh 2,500</div><p>For individuals and small teams who need cleaner, more useful spreadsheets.</p><ul class="clean"><li>Data cleaning and formatting</li><li>Basic formulas and summaries</li><li>One agreed output file</li></ul><a class="btn btn-primary" href="#contact" data-service="Excel data support">Enquire</a></article>
+          <article class="price-card featured"><div class="type">Insights</div><h3>Power BI dashboard</h3><div class="price">From KSh 5,000</div><p>For organisations that want a clearer view of their key performance data.</p><ul class="clean"><li>Data preparation</li><li>Core dashboard visuals</li><li>One review and handover</li></ul><a class="btn btn-primary" href="#contact" data-service="Power BI dashboard">Enquire</a></article>
+          <article class="price-card"><div class="type">Analysis</div><h3>Python data analysis</h3><div class="price">From KSh 3,500</div><p>For research, operational and business datasets requiring structured analysis.</p><ul class="clean"><li>Data inspection and cleaning</li><li>Exploratory analysis</li><li>Charts and findings summary</li></ul><a class="btn btn-primary" href="#contact" data-service="Python data analysis">Enquire</a></article>
+          <article class="price-card"><div class="type">Web</div><h3>Business website</h3><div class="price">From KSh 10,000</div><p>For small organisations that need a professional online presence.</p><ul class="clean"><li>Responsive landing website</li><li>Services and contact sections</li><li>Basic search-friendly setup</li></ul><a class="btn btn-primary" href="#contact" data-service="Business website">Enquire</a></article>
+        </div>
+        <p class="note">International projects are quoted in the client's preferred currency where practical. Hosting, domain registration, paid software, complex integrations and ongoing maintenance are quoted separately. A deposit and written scope are agreed before work starts.</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Capabilities & demonstrations</div><h2>Examples of the problems we can help solve.</h2><p>The concepts below illustrate service capabilities. They are demonstration project descriptions, not claims of completed client engagements.</p></div>
+        <div class="work-grid">
+          <article class="work-card"><div class="work-art"><span class="mini">Demo concept 01</span><strong>Business performance dashboard</strong></div><div class="work-copy"><h3>Power BI reporting</h3><p>A sample dashboard concept for tracking sales, expenses and performance indicators from structured business data.</p><span class="tag">Power BI · Excel</span></div></article>
+          <article class="work-card"><div class="work-art teal"><span class="mini">Demo concept 02</span><strong>Digital records & workflow</strong></div><div class="work-copy"><h3>Custom web application</h3><p>A sample digital records workflow showing how forms, databases and reports can reduce repetitive administration.</p><span class="tag">Web development · Database</span></div></article>
+          <article class="work-card"><div class="work-art blue"><span class="mini">Technical experience</span><strong>Meteorological data systems</strong></div><div class="work-copy"><h3>Weather data technology</h3><p>Practical experience developing a meteorological application and working with weather observations and reporting workflows. Further details can be shared where authorised.</p><span class="tag">Python · Data · Meteorology</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-panel">
+          <div class="eyebrow">The approach</div><h3>Technology should solve a problem, not create another one.</h3>
+          <p>We focus on understanding the task, agreeing on a practical scope and delivering a solution that the client can use and maintain.</p>
+          <div class="about-points"><div class="point">✓ Practical delivery</div><div class="point">✓ Clear scope</div><div class="point">✓ Client communication</div><div class="point">✓ Support options</div></div>
+        </div>
+        <div class="about-copy">
+          <div class="kicker">About Kamesa Digital Solutions</div><h2>Technical skills with a practical, problem-solving mindset.</h2>
+          <p>Kamesa Digital Solutions is an independent digital services initiative founded by Peter Kamesa, bringing together experience and training in meteorology, data science, programming, software development and Internet of Things technologies.</p>
+          <p>Our current focus is helping small businesses, institutions, researchers and organisations make better use of their data and adopt useful digital tools.</p>
+          <p>Whether you need a dashboard, an automated spreadsheet, a data analysis or a website, the first step is a conversation about the outcome you need.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head"><div class="kicker">How it works</div><h2>A straightforward process from enquiry to delivery.</h2></div>
+        <div class="steps">
+          <article class="card"><div class="step-num">01</div><h3>Discuss</h3><p>Tell us about your goal, current process, data and expected outcome.</p></article>
+          <article class="card"><div class="step-num">02</div><h3>Agree</h3><p>Receive a clear scope, timeline, deliverables and quotation before work begins.</p></article>
+          <article class="card"><div class="step-num">03</div><h3>Deliver</h3><p>Review the agreed solution, provide feedback and receive the final handover.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-head"><div class="eyebrow">Let's discuss your project</div><h2>Have a problem we can help solve?</h2><p>Share a little about what you need. We will review the requirements and respond with practical next steps.</p></div>
+          <div class="contact-details">
+            <div class="contact-item"><strong>Email</strong><a href="mailto:peterkamesa6@gmail.com">peterkamesa6@gmail.com</a></div>
+            <div class="contact-item"><strong>Service area</strong>Kenya · Remote projects internationally</div>
+            <div class="contact-item"><strong>Business focus</strong>Data analytics · Software development · Automation</div>
+          </div>
+        </div>
+        <form id="enquiryForm">
+          <h3>Project enquiry</h3>
+          <label for="name">Your name</label><input id="name" name="name" required placeholder="Full name">
+          <label for="email">Your email</label><input id="email" name="email" type="email" required placeholder="name@example.com">
+          <label for="service">What do you need?</label>
+          <select id="service" name="service"><option>Excel data support</option><option>Power BI dashboard</option><option>Python data analysis</option><option>Business website</option><option>Custom software / automation</option><option>Other enquiry</option></select>
+          <label for="message">Tell us about your project</label><textarea id="message" name="message" required placeholder="What problem are you trying to solve?"></textarea>
+          <button class="btn btn-primary" type="submit">Prepare email enquiry</button>
+          <p class="form-help">This form opens your email application with a pre-filled message. It does not store or transmit your information on this website.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><span class="footer-brand">KAMESA DIGITAL SOLUTIONS</span><span>© <span id="year"></span> Kamesa Digital Solutions. All rights reserved.</span><span>Data. Technology. Solutions.</span></div></footer>
+
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+    document.querySelectorAll('[data-service]').forEach(btn=>btn.addEventListener('click',()=>{document.getElementById('service').value=btn.dataset.service;}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const f=new FormData(e.target);
+      const subject=encodeURIComponent('Project enquiry - Kamesa Digital Solutions');
+      const body=encodeURIComponent(`Name: ${f.get('name')}\nEmail: ${f.get('email')}\nService: ${f.get('service')}\n\nProject details:\n${f.get('message')}`);
+      window.location.href=`mailto:peterkamesa6@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
